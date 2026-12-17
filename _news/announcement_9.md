@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I was selected as a **2026–2027 Rising Star in Electrical Engineering and Computer Science (EECS)** 
+I was selected as a **2026–2027 Rising Star in Electrical Engineering and Computer Science (EECS)**.
