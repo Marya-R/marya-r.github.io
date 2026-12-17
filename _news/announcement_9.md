@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I was selected as a **2026–2027 Rising Star in Electrical Engineering and Computer Science (EECS)** at the **University of Washington**. The Rising Stars workshop will take place in Seattle from **January 11–13, 2027**.
+I was selected as a **2026–2027 Rising Star in Electrical Engineering and Computer Science (EECS)** 
